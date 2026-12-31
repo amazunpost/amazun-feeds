@@ -1,7 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:amazun="urn:amazun:editorial:v1">
 <channel>
-<title>AMAZUN | Agronegócio — Cepea</title><link>https://ruralcastshow.com.br/</link><description>Notícias de mercado agropecuário da Redação AMAZUN, com dados e releases do Cepea.</description><language>pt-BR</language><lastBuildDate>Thu, 31 Dec 2026 17:50:30 GMT</lastBuildDate><atom:link href="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/cepea-agronegocio.xml" rel="self" type="application/rss+xml"/><amazun:indice>eyJpbmRpY2Fkb3JlcyI6eyJjYWZlIjoiMjAyNi0xMi0zMCIsImJvaS1nb3JkbyI6IjIwMjYtMTItMzAiLCJiZXplcnJvIjoiMjAyNi0xMi0zMCIsImZyYW5nbyI6IjIwMjYtMTItMzAifSwicmVsZWFzZXMiOnsicmVsZWFzZS1sZWl0ZS1jZXBlYS1wcmVjby1kby1sZWl0ZS1hby1wcm9kdXRvci1jYWktZW0tbm92ZW1icm8tcGVsby0zby1tZXMtY29uc2VjdXRpdm8iOnsiZGF0YSI6IjIwMjYtMTItMzAiLCJ0aXR1bG8iOiJsZWl0ZS9jZXBlYTogcHJlw6dvIGRvIGxlaXRlIGFvIHByb2R1dG9yIGNhaSBlbSBub3ZlbWJybyBwZWxvIDPCuiBtw6pzIGNvbnNlY3V0aXZvIn19fQ==</amazun:indice>
+<title>AMAZUN | Agronegócio — Cepea</title><link>https://ruralcastshow.com.br/</link><description>Notícias de mercado agropecuário da Redação AMAZUN, com dados e releases do Cepea.</description><language>pt-BR</language><lastBuildDate>Thu, 31 Dec 2026 18:00:16 GMT</lastBuildDate><atom:link href="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/cepea-agronegocio.xml" rel="self" type="application/rss+xml"/><amazun:indice>eyJpbmRpY2Fkb3JlcyI6eyJjYWZlIjoiMjAyNi0xMi0zMCIsImJvaS1nb3JkbyI6IjIwMjYtMTItMzAiLCJiZXplcnJvIjoiMjAyNi0xMi0zMCIsImZyYW5nbyI6IjIwMjYtMTItMzAiLCJzb2phIjoiMjAyNi0xMi0zMCJ9LCJyZWxlYXNlcyI6eyJyZWxlYXNlLWxlaXRlLWNlcGVhLXByZWNvLWRvLWxlaXRlLWFvLXByb2R1dG9yLWNhaS1lbS1ub3ZlbWJyby1wZWxvLTNvLW1lcy1jb25zZWN1dGl2byI6eyJkYXRhIjoiMjAyNi0xMi0zMCIsInRpdHVsbyI6ImxlaXRlL2NlcGVhOiBwcmXDp28gZG8gbGVpdGUgYW8gcHJvZHV0b3IgY2FpIGVtIG5vdmVtYnJvIHBlbG8gM8K6IG3DqnMgY29uc2VjdXRpdm8ifX19</amazun:indice>
+<item>
+<dc:creator>ruralcastshow</dc:creator>
+<source url="https://ruralcastshow.com.br/">ruralcastshow</source>
+<dc:source>https://ruralcastshow.com.br/</dc:source>
+<amazun:autorImprensa>false</amazun:autorImprensa>
+<title>Soja fica em R$ 160,68 por saca de 60 kg em Paranaguá (PR) em 30/12/2026</title>
+<link>https://github.com/amazunpost/amazun-feeds/blob/main/materias/cepea/soja-2026-12-30.md</link>
+<guid isPermaLink="false">urn:amazun:cepea:soja-2026-12-30</guid>
+<pubDate>Thu, 31 Dec 2026 18:00:16 GMT</pubDate>
+<category>Agronegócio</category>
+<description>Soja registrou R$ 160,68 por saca de 60 kg em Paranaguá (PR), com alta de 1,76% no dia.</description>
+<content:encoded><![CDATA[<p><strong>Indicador do Cepea tem como referência o dia 30 de dezembro de 2026.</strong></p><p>O Cepea/Esalq-USP registrou R$ 160,68 por saca de 60 kg em Paranaguá (PR) para soja em 30 de dezembro de 2026. Na leitura de 29/12/2026, a mesma série apontava R$ 157,90.</p><p>Na comparação diária, o indicador mostrou alta de 1,76%. No acumulado do mês até essa data, houve queda de 2,68%.</p><p>O valor se refere à praça de Paranaguá, no Paraná, uma das referências que o Cepea divulga para o mercado brasileiro de soja.</p><p>Fonte: <a href="https://www.cepea.org.br/br/indicador/soja.aspx">Cepea/Esalq-USP</a>.</p><figure><img src="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/imagens/cepea/soja-2026-12-30.jpg" alt="Ilustração editorial — Mercado de soja"/><figcaption>Imagem gerada por IA para o Grupo AMAZUN</figcaption></figure>]]></content:encoded>
+<amazun:linhaFina>Indicador do Cepea tem como referência o dia 30 de dezembro de 2026.</amazun:linhaFina>
+<amazun:chapeu>Mercado de soja</amazun:chapeu>
+<amazun:dataReferencia>2026-12-30</amazun:dataReferencia>
+<amazun:tag>Mercado de soja</amazun:tag>
+<amazun:tag>Soja</amazun:tag>
+<amazun:tag>Cotações</amazun:tag>
+<amazun:tag>Cepea</amazun:tag>
+<amazun:tag>Agronegócio</amazun:tag>
+<enclosure url="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/imagens/cepea/soja-2026-12-30.jpg" type="image/jpeg" length="904603"/>
+<media:content url="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/imagens/cepea/soja-2026-12-30.jpg" type="image/jpeg" medium="image"><media:credit>Imagem gerada por IA para o Grupo AMAZUN</media:credit></media:content>
+</item>
 <item>
 <dc:creator>ruralcastshow</dc:creator>
 <source url="https://ruralcastshow.com.br/">ruralcastshow</source>
