@@ -1,7 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:amazun="urn:amazun:editorial:v1">
 <channel>
-<title>AMAZUN | Agronegócio — Cepea</title><link>https://ruralcastshow.com.br/</link><description>Notícias de mercado agropecuário da Redação AMAZUN, com dados e releases do Cepea.</description><language>pt-BR</language><lastBuildDate>Thu, 31 Dec 2026 18:10:15 GMT</lastBuildDate><atom:link href="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/cepea-agronegocio.xml" rel="self" type="application/rss+xml"/><amazun:indice>eyJpbmRpY2Fkb3JlcyI6eyJjYWZlIjoiMjAyNi0xMi0zMCIsImJvaS1nb3JkbyI6IjIwMjYtMTItMzAiLCJiZXplcnJvIjoiMjAyNi0xMi0zMCIsImZyYW5nbyI6IjIwMjYtMTItMzAiLCJzb2phIjoiMjAyNi0xMi0zMCIsIm92b3MiOiIyMDI2LTEyLTMwIn0sInJlbGVhc2VzIjp7InJlbGVhc2UtbGVpdGUtY2VwZWEtcHJlY28tZG8tbGVpdGUtYW8tcHJvZHV0b3ItY2FpLWVtLW5vdmVtYnJvLXBlbG8tM28tbWVzLWNvbnNlY3V0aXZvIjp7ImRhdGEiOiIyMDI2LTEyLTMwIiwidGl0dWxvIjoibGVpdGUvY2VwZWE6IHByZcOnbyBkbyBsZWl0ZSBhbyBwcm9kdXRvciBjYWkgZW0gbm92ZW1icm8gcGVsbyAzwrogbcOqcyBjb25zZWN1dGl2byJ9fX0=</amazun:indice>
+<title>AMAZUN | Agronegócio — Cepea</title><link>https://ruralcastshow.com.br/</link><description>Notícias de mercado agropecuário da Redação AMAZUN, com dados e releases do Cepea.</description><language>pt-BR</language><lastBuildDate>Thu, 31 Dec 2026 18:20:16 GMT</lastBuildDate><atom:link href="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/cepea-agronegocio.xml" rel="self" type="application/rss+xml"/><amazun:indice>eyJpbmRpY2Fkb3JlcyI6eyJjYWZlIjoiMjAyNi0xMi0zMCIsImJvaS1nb3JkbyI6IjIwMjYtMTItMzAiLCJiZXplcnJvIjoiMjAyNi0xMi0zMCIsImZyYW5nbyI6IjIwMjYtMTItMzAiLCJzb2phIjoiMjAyNi0xMi0zMCIsIm92b3MiOiIyMDI2LTEyLTMwIiwibGVpdGUiOiIyMDI2LTExIn0sInJlbGVhc2VzIjp7InJlbGVhc2UtbGVpdGUtY2VwZWEtcHJlY28tZG8tbGVpdGUtYW8tcHJvZHV0b3ItY2FpLWVtLW5vdmVtYnJvLXBlbG8tM28tbWVzLWNvbnNlY3V0aXZvIjp7ImRhdGEiOiIyMDI2LTEyLTMwIiwidGl0dWxvIjoibGVpdGUvY2VwZWE6IHByZcOnbyBkbyBsZWl0ZSBhbyBwcm9kdXRvciBjYWkgZW0gbm92ZW1icm8gcGVsbyAzwrogbcOqcyBjb25zZWN1dGl2byJ9fX0=</amazun:indice>
+<item>
+<dc:creator>ruralcastshow</dc:creator>
+<source url="https://ruralcastshow.com.br/">ruralcastshow</source>
+<dc:source>https://ruralcastshow.com.br/</dc:source>
+<amazun:autorImprensa>false</amazun:autorImprensa>
+<title>Leite ao produtor fica em R$ 2,4915 por litro na média Brasil em novembro de 2026</title>
+<link>https://github.com/amazunpost/amazun-feeds/blob/main/materias/cepea/leite-2026-11.md</link>
+<guid isPermaLink="false">urn:amazun:cepea:leite-2026-11</guid>
+<pubDate>Thu, 31 Dec 2026 18:20:16 GMT</pubDate>
+<category>Agronegócio</category>
+<description>A média Brasil do leite ao produtor foi de R$ 2,4915 por litro em novembro de 2026.</description>
+<content:encoded><![CDATA[<p><strong>Levantamento mensal do Cepea acompanha o preço recebido pelo produtor nas regiões pesquisadas.</strong></p><p>A média Brasil do leite ao produtor foi de R$ 2,4915 por litro em novembro de 2026. O valor consta do indicador do Centro de Estudos Avançados em Economia Aplicada (Cepea/Esalq-USP).</p><p>Na referência anterior exibida, de out/26, o levantamento registrou R$ 2,6227 por litro. A comparação considera dois períodos da mesma série.</p><p>A média Brasil é a referência mensal do Cepea para o leite ao produtor nas praças que compõem o indicador.</p><p>Fonte: <a href="https://www.cepea.org.br/br/indicador/leite.aspx">Cepea/Esalq-USP</a>.</p><figure><img src="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/imagens/cepea/leite-2026-11.jpg" alt="Ilustração editorial — Mercado de leite"/><figcaption>Imagem gerada por IA para o Grupo AMAZUN</figcaption></figure>]]></content:encoded>
+<amazun:linhaFina>Levantamento mensal do Cepea acompanha o preço recebido pelo produtor nas regiões pesquisadas.</amazun:linhaFina>
+<amazun:chapeu>Mercado de leite</amazun:chapeu>
+<amazun:dataReferencia>2026-11</amazun:dataReferencia>
+<amazun:tag>Mercado de leite</amazun:tag>
+<amazun:tag>Leite ao produtor</amazun:tag>
+<amazun:tag>Cotações</amazun:tag>
+<amazun:tag>Cepea</amazun:tag>
+<amazun:tag>Agronegócio</amazun:tag>
+<enclosure url="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/imagens/cepea/leite-2026-11.jpg" type="image/jpeg" length="955986"/>
+<media:content url="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/imagens/cepea/leite-2026-11.jpg" type="image/jpeg" medium="image"><media:credit>Imagem gerada por IA para o Grupo AMAZUN</media:credit></media:content>
+</item>
 <item>
 <dc:creator>ruralcastshow</dc:creator>
 <source url="https://ruralcastshow.com.br/">ruralcastshow</source>
