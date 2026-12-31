@@ -1,7 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:amazun="urn:amazun:editorial:v1">
 <channel>
-<title>AMAZUN | Agronegócio — Cepea</title><link>https://ruralcastshow.com.br/</link><description>Notícias de mercado agropecuário da Redação AMAZUN, com dados e releases do Cepea.</description><language>pt-BR</language><lastBuildDate>Thu, 31 Dec 2026 18:00:16 GMT</lastBuildDate><atom:link href="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/cepea-agronegocio.xml" rel="self" type="application/rss+xml"/><amazun:indice>eyJpbmRpY2Fkb3JlcyI6eyJjYWZlIjoiMjAyNi0xMi0zMCIsImJvaS1nb3JkbyI6IjIwMjYtMTItMzAiLCJiZXplcnJvIjoiMjAyNi0xMi0zMCIsImZyYW5nbyI6IjIwMjYtMTItMzAiLCJzb2phIjoiMjAyNi0xMi0zMCJ9LCJyZWxlYXNlcyI6eyJyZWxlYXNlLWxlaXRlLWNlcGVhLXByZWNvLWRvLWxlaXRlLWFvLXByb2R1dG9yLWNhaS1lbS1ub3ZlbWJyby1wZWxvLTNvLW1lcy1jb25zZWN1dGl2byI6eyJkYXRhIjoiMjAyNi0xMi0zMCIsInRpdHVsbyI6ImxlaXRlL2NlcGVhOiBwcmXDp28gZG8gbGVpdGUgYW8gcHJvZHV0b3IgY2FpIGVtIG5vdmVtYnJvIHBlbG8gM8K6IG3DqnMgY29uc2VjdXRpdm8ifX19</amazun:indice>
+<title>AMAZUN | Agronegócio — Cepea</title><link>https://ruralcastshow.com.br/</link><description>Notícias de mercado agropecuário da Redação AMAZUN, com dados e releases do Cepea.</description><language>pt-BR</language><lastBuildDate>Thu, 31 Dec 2026 18:10:15 GMT</lastBuildDate><atom:link href="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/cepea-agronegocio.xml" rel="self" type="application/rss+xml"/><amazun:indice>eyJpbmRpY2Fkb3JlcyI6eyJjYWZlIjoiMjAyNi0xMi0zMCIsImJvaS1nb3JkbyI6IjIwMjYtMTItMzAiLCJiZXplcnJvIjoiMjAyNi0xMi0zMCIsImZyYW5nbyI6IjIwMjYtMTItMzAiLCJzb2phIjoiMjAyNi0xMi0zMCIsIm92b3MiOiIyMDI2LTEyLTMwIn0sInJlbGVhc2VzIjp7InJlbGVhc2UtbGVpdGUtY2VwZWEtcHJlY28tZG8tbGVpdGUtYW8tcHJvZHV0b3ItY2FpLWVtLW5vdmVtYnJvLXBlbG8tM28tbWVzLWNvbnNlY3V0aXZvIjp7ImRhdGEiOiIyMDI2LTEyLTMwIiwidGl0dWxvIjoibGVpdGUvY2VwZWE6IHByZcOnbyBkbyBsZWl0ZSBhbyBwcm9kdXRvciBjYWkgZW0gbm92ZW1icm8gcGVsbyAzwrogbcOqcyBjb25zZWN1dGl2byJ9fX0=</amazun:indice>
+<item>
+<dc:creator>ruralcastshow</dc:creator>
+<source url="https://ruralcastshow.com.br/">ruralcastshow</source>
+<dc:source>https://ruralcastshow.com.br/</dc:source>
+<amazun:autorImprensa>false</amazun:autorImprensa>
+<title>Caixa de ovos brancos custa R$ 123,25 em Bastos em 30/12/2026</title>
+<link>https://github.com/amazunpost/amazun-feeds/blob/main/materias/cepea/ovos-2026-12-30.md</link>
+<guid isPermaLink="false">urn:amazun:cepea:ovos-2026-12-30</guid>
+<pubDate>Thu, 31 Dec 2026 18:10:15 GMT</pubDate>
+<category>Agronegócio</category>
+<description>Em Bastos (SP), a caixa de ovos brancos ficou em R$ 123,25 e a de vermelhos, em R$ 136,28.</description>
+<content:encoded><![CDATA[<p><strong>Preços do Cepea para 30 de dezembro de 2026 consideram caixas de 30 dúzias na praça paulista.</strong></p><p>O levantamento do Cepea/Esalq-USP de 30 de dezembro de 2026 apontou R$ 123,25 para a caixa de ovos brancos em Bastos. Na mesma praça, a caixa de ovos vermelhos foi negociada em média a R$ 136,28.</p><p>A pesquisa acompanha ovos comerciais vendidos à vista. Em Bastos, a referência FOB deixa o frete por conta do comprador. Cada caixa corresponde a 30 dúzias.</p><p>Fonte: <a href="https://www.cepea.org.br/br/indicador/ovos.aspx">Cepea/Esalq-USP</a>.</p><figure><img src="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/imagens/cepea/ovos-2026-12-30.jpg" alt="Ilustração editorial — Mercado de ovos"/><figcaption>Imagem gerada por IA para o Grupo AMAZUN</figcaption></figure>]]></content:encoded>
+<amazun:linhaFina>Preços do Cepea para 30 de dezembro de 2026 consideram caixas de 30 dúzias na praça paulista.</amazun:linhaFina>
+<amazun:chapeu>Mercado de ovos</amazun:chapeu>
+<amazun:dataReferencia>2026-12-30</amazun:dataReferencia>
+<amazun:tag>Mercado de ovos</amazun:tag>
+<amazun:tag>Ovos</amazun:tag>
+<amazun:tag>Cotações</amazun:tag>
+<amazun:tag>Cepea</amazun:tag>
+<amazun:tag>Agronegócio</amazun:tag>
+<enclosure url="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/imagens/cepea/ovos-2026-12-30.jpg" type="image/jpeg" length="917230"/>
+<media:content url="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/imagens/cepea/ovos-2026-12-30.jpg" type="image/jpeg" medium="image"><media:credit>Imagem gerada por IA para o Grupo AMAZUN</media:credit></media:content>
+</item>
 <item>
 <dc:creator>ruralcastshow</dc:creator>
 <source url="https://ruralcastshow.com.br/">ruralcastshow</source>
