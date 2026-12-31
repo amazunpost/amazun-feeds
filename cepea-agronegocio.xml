@@ -1,7 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:amazun="urn:amazun:editorial:v1">
 <channel>
-<title>AMAZUN | Agronegócio — Cepea</title><link>https://ruralcastshow.com.br/</link><description>Notícias de mercado agropecuário da Redação AMAZUN, com dados e releases do Cepea.</description><language>pt-BR</language><lastBuildDate>Thu, 31 Dec 2026 18:20:16 GMT</lastBuildDate><atom:link href="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/cepea-agronegocio.xml" rel="self" type="application/rss+xml"/><amazun:indice>eyJpbmRpY2Fkb3JlcyI6eyJjYWZlIjoiMjAyNi0xMi0zMCIsImJvaS1nb3JkbyI6IjIwMjYtMTItMzAiLCJiZXplcnJvIjoiMjAyNi0xMi0zMCIsImZyYW5nbyI6IjIwMjYtMTItMzAiLCJzb2phIjoiMjAyNi0xMi0zMCIsIm92b3MiOiIyMDI2LTEyLTMwIiwibGVpdGUiOiIyMDI2LTExIn0sInJlbGVhc2VzIjp7InJlbGVhc2UtbGVpdGUtY2VwZWEtcHJlY28tZG8tbGVpdGUtYW8tcHJvZHV0b3ItY2FpLWVtLW5vdmVtYnJvLXBlbG8tM28tbWVzLWNvbnNlY3V0aXZvIjp7ImRhdGEiOiIyMDI2LTEyLTMwIiwidGl0dWxvIjoibGVpdGUvY2VwZWE6IHByZcOnbyBkbyBsZWl0ZSBhbyBwcm9kdXRvciBjYWkgZW0gbm92ZW1icm8gcGVsbyAzwrogbcOqcyBjb25zZWN1dGl2byJ9fX0=</amazun:indice>
+<title>AMAZUN | Agronegócio — Cepea</title><link>https://ruralcastshow.com.br/</link><description>Notícias de mercado agropecuário da Redação AMAZUN, com dados e releases do Cepea.</description><language>pt-BR</language><lastBuildDate>Thu, 31 Dec 2026 18:30:16 GMT</lastBuildDate><atom:link href="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/cepea-agronegocio.xml" rel="self" type="application/rss+xml"/><amazun:indice>eyJpbmRpY2Fkb3JlcyI6eyJjYWZlIjoiMjAyNi0xMi0zMCIsImJvaS1nb3JkbyI6IjIwMjYtMTItMzAiLCJiZXplcnJvIjoiMjAyNi0xMi0zMCIsImZyYW5nbyI6IjIwMjYtMTItMzAiLCJzb2phIjoiMjAyNi0xMi0zMCIsIm92b3MiOiIyMDI2LTEyLTMwIiwibGVpdGUiOiIyMDI2LTExIiwibWlsaG8iOiIyMDI2LTEyLTMwIn0sInJlbGVhc2VzIjp7InJlbGVhc2UtbGVpdGUtY2VwZWEtcHJlY28tZG8tbGVpdGUtYW8tcHJvZHV0b3ItY2FpLWVtLW5vdmVtYnJvLXBlbG8tM28tbWVzLWNvbnNlY3V0aXZvIjp7ImRhdGEiOiIyMDI2LTEyLTMwIiwidGl0dWxvIjoibGVpdGUvY2VwZWE6IHByZcOnbyBkbyBsZWl0ZSBhbyBwcm9kdXRvciBjYWkgZW0gbm92ZW1icm8gcGVsbyAzwrogbcOqcyBjb25zZWN1dGl2byJ9fX0=</amazun:indice>
+<item>
+<dc:creator>ruralcastshow</dc:creator>
+<source url="https://ruralcastshow.com.br/">ruralcastshow</source>
+<dc:source>https://ruralcastshow.com.br/</dc:source>
+<amazun:autorImprensa>false</amazun:autorImprensa>
+<title>Milho fica em R$ 65,88 por saca de 60 kg na referência de Campinas (SP) em 30/12/2026</title>
+<link>https://github.com/amazunpost/amazun-feeds/blob/main/materias/cepea/milho-2026-12-30.md</link>
+<guid isPermaLink="false">urn:amazun:cepea:milho-2026-12-30</guid>
+<pubDate>Thu, 31 Dec 2026 18:30:16 GMT</pubDate>
+<category>Agronegócio</category>
+<description>Milho registrou R$ 65,88 por saca de 60 kg na referência de Campinas (SP), com alta de 0,05% no dia.</description>
+<content:encoded><![CDATA[<p><strong>Indicador do Cepea tem como referência o dia 30 de dezembro de 2026.</strong></p><p>O Cepea/Esalq-USP registrou R$ 65,88 por saca de 60 kg na referência de Campinas (SP) para milho em 30 de dezembro de 2026. Na leitura de 29/12/2026, a mesma série apontava R$ 65,85.</p><p>Na comparação diária, o indicador mostrou alta de 0,05%. No acumulado do mês até essa data, houve queda de 3,07%.</p><p>A série expressa o valor à vista por saca de 60 kg, com desconto do prazo de pagamento pela taxa CDI/Cetip.</p><p>Fonte: <a href="https://www.cepea.org.br/br/indicador/milho.aspx">Cepea/Esalq-USP</a>.</p><figure><img src="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/imagens/cepea/milho-2026-12-30.jpg" alt="Ilustração editorial — Mercado de milho"/><figcaption>Imagem gerada por IA para o Grupo AMAZUN</figcaption></figure>]]></content:encoded>
+<amazun:linhaFina>Indicador do Cepea tem como referência o dia 30 de dezembro de 2026.</amazun:linhaFina>
+<amazun:chapeu>Mercado de milho</amazun:chapeu>
+<amazun:dataReferencia>2026-12-30</amazun:dataReferencia>
+<amazun:tag>Mercado de milho</amazun:tag>
+<amazun:tag>Milho</amazun:tag>
+<amazun:tag>Cotações</amazun:tag>
+<amazun:tag>Cepea</amazun:tag>
+<amazun:tag>Agronegócio</amazun:tag>
+<enclosure url="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/imagens/cepea/milho-2026-12-30.jpg" type="image/jpeg" length="1154865"/>
+<media:content url="https://raw.githubusercontent.com/amazunpost/amazun-feeds/main/imagens/cepea/milho-2026-12-30.jpg" type="image/jpeg" medium="image"><media:credit>Imagem gerada por IA para o Grupo AMAZUN</media:credit></media:content>
+</item>
 <item>
 <dc:creator>ruralcastshow</dc:creator>
 <source url="https://ruralcastshow.com.br/">ruralcastshow</source>
